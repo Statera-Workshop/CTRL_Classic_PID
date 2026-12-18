@@ -1,0 +1,17 @@
+{
+ "name": "ctrl_pid",
+ "group": "CTRL",
+ "stage": "S-run",
+ "verdict": "pass",
+ "reason": "works, better than the reference",
+ "metric": "RMS tracking error (m)",
+ "value": 0.1217,
+ "chance": 100.1327,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.0,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-18 13:08",
+ "notes": "2D double integrator, figure-8, 1 m initial offset, constant disturbance + noise"
+}
